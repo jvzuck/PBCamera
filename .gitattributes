@@ -1,0 +1,7 @@
+*.pb text eol=crlf
+*.pbi text eol=crlf
+*.cmd text eol=crlf
+LICENSES.txt text eol=crlf
+*.cpp text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
